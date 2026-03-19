@@ -4,19 +4,9 @@ nav {
   gap: 16px;
 }
 
-nav a {
-  text-decoration: none;
-  color: gray;
-}
-
 nav a.active {
   color: black;
   font-weight: bold;
-}
-
-/* 다크모드일 때 기본 글자색 변경 */
-.dark nav a {
-  color: #9ca3af; /* gray-400 정도 */
 }
 
 nav a.active {

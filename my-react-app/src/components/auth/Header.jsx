@@ -17,7 +17,7 @@ const Header = () => {
   `;
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-100 dark:border-slate-800">
+    <header className="sticky top-0 z-50 w-full bg-white/80 dark:bg-slate-600/80 backdrop-blur-md border-b border-slate-100 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         
         {/* 왼쪽: 로고 및 네비게이션 */}
@@ -40,6 +40,13 @@ const Header = () => {
             <Link to="/chat/stream-history" className={navItemStyle("/")}>
               챗 기록 테스트
               {isActive("/chat/stream-history") && (
+                <span className="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 rounded-full animate-in fade-in slide-in-from-bottom-1" />
+              )}
+            </Link>
+
+            <Link to="/chat/ai" className={navItemStyle("/")}>
+              OpenAI 챗 테스트
+              {isActive("/chat/ai") && (
                 <span className="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 rounded-full animate-in fade-in slide-in-from-bottom-1" />
               )}
             </Link>

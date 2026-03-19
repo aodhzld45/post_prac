@@ -13,6 +13,7 @@ import PostWrite from "../../components/post/PostWrite";
 import PostDetail from "../../components/post/PostDetail"
 import Chat from "../../components/chat_prac/Chat";
 import ChatHistory from "../../components/chat_prac/ChatHistory";
+import AiChatPage from "../../components/chat_prac/AiChatPage";
 
 // src/router/index.jsx
 const router = createBrowserRouter([
@@ -46,7 +47,8 @@ const router = createBrowserRouter([
         path: "chat",
         children: [
           { path: "stream", element: <Chat /> },
-          { path: "stream-history", element: <ChatHistory />}
+          { path: "stream-history", element: <ChatHistory />},
+          { path: "ai", element: <AiChatPage /> },
         ]
       },
       {
